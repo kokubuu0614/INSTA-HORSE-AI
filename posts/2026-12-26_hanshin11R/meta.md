@@ -8,4 +8,5 @@
 - 投稿URL: https://www.instagram.com/p/DhXmJUCoXKu/
 
 ## レース結果 (投稿後に記入)
-(未記入)
+- ◎の着順: 1着 / 単勝払戻 220円 / 複勝払戻 110円
+- 結果投稿: https://www.instagram.com/p/DhZ7ZEeFQfL/
